@@ -1,7 +1,7 @@
-![logo_title](https://cdn.modrinth.com/data/cached_images/4d1b9b8d6b6b98e964ce162de291405ea8bbd260.png)
+![logo_title](https://github.com/ArtemonMC/PVpack/blob/main/assets/logo_title.png?raw=true)
 ㅤ
 ㅤ
-![separator](https://cdn.modrinth.com/data/cached_images/77bf549733ad82f8f322374162d546fa2d224e99.png)
+![separator](https://github.com/ArtemonMC/PVpack/blob/main/assets/separator-candy-cane.png?raw=true)
 
 
 PVPack — это сборка со всеми необходимыми модами для игры на сервере POLITMINE VANILLA.
@@ -26,19 +26,19 @@ PVPack — это сборка со всеми необходимыми мода
 
 **Данная сборка является базовой и не содержит дополнительных визуальных модов, так как они могут понравиться не всем. Вы всегда можете добавить их самостоятельно.**
 
-![separator](https://cdn.modrinth.com/data/cached_images/77bf549733ad82f8f322374162d546fa2d224e99.png)
+![separator](https://github.com/ArtemonMC/PVpack/blob/main/assets/separator-candy-cane.png?raw=true)
 
 # Кастомное меню #
 ![custom menu](https://github.com/ArtemonMC/PVpack/blob/main/assets/custom_menu.png?raw=true)
 В нём можно начать играть, нажав одну кнопку, а также найти все полезные ссылки проекта.
 
-![separator](https://cdn.modrinth.com/data/cached_images/77bf549733ad82f8f322374162d546fa2d224e99.png)
+![separator](https://github.com/ArtemonMC/PVpack/blob/main/assets/separator-candy-cane.png?raw=true)
 
 # Оптимизация
 ![fps](https://cdn.modrinth.com/data/cached_images/d381299d99c805bd9d39db3ed5e1a6c427fb7a8a.png)
 PVpack работает быстрее, чем чистый Minecraft. Входящие в комплект модификации обеспечивают заметное повышение производительности на любом устройстве.
 
-![separator](https://cdn.modrinth.com/data/cached_images/77bf549733ad82f8f322374162d546fa2d224e99.png)
+![separator](https://github.com/ArtemonMC/PVpack/blob/main/assets/separator-candy-cane.png?raw=true)
 
 
 # Eng:
